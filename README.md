@@ -34,14 +34,14 @@
 
 > Building an AI system that can transform natural language into accurate SQL — and proving it works through structured evaluation pipelines, benchmarks, and automated tests.
 
-### 📊 Evaluation Results — 26 / 39 Cases Passing (66.7%)
+### 📊 Evaluation Results — 33 / 39 Cases Passing (84.6%)
 
 ```
-Easy   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥     13/16  (81.3%)
-Medium 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥             9/13  (69.2%)
-Hard   🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥                   4/10  (40.0%)
+Easy   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥      15/16  (93.8%)
+Medium 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥            11/13  (84.6%)
+Hard   🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥                  7/10  (70.0%)
 ─────────────────────────────────────────────────────
-All    🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥   26/39  (66.7%)
+All    🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥   33/39  (84.6%)
 ```
 
 🔗 Full breakdown → [Text2Sql-Agent](https://github.com/Riishi-01/Text2Sql-Agent)
@@ -52,28 +52,17 @@ All    🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩�
 
 ### 💳 AI CIBIL Coach
 
-**Customer-Facing Credit Advisor** — *Phase 1 of 2 Complete*
-
-![Progress](https://progress-bar.xyz/50?color=brightgreen&width=420&title=Progress%201%20of%202)
+**Customer-Facing Credit Advisor** — *Live · Deployed* ✨
 
 </div>
 
 > An intelligent, customer-facing CIBIL coach that ingests KYC information (PAN card & income data), extracts credit profile metrics, and generates hyper-personalized score improvement plans.
 
-### 📈 Project Milestones & Roadmap — 1/2 Completed
-
-```
-Phase 1: Core KYC Ingestion & Plan Generator Engine  🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩   100%
-Phase 2: Frontend UX, LLM-as-a-Judge Evals & Deploy  🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥    50%
-────────────────────────────────────────────────────────────────────────────────────────
-Overall  🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥    50%
-```
-
 - [x] **KYC & Credit Profile Analysis:** Processes PAN card details and income metrics to compute credit standing.
 - [x] **Personalized Action Plan Engine:** Generates structured, actionable credit score improvement strategies.
-- [ ] **Frontend Enhancement:** Polishing intuitive client UI and interactive dashboard experience.
-- [ ] **LLM-as-a-Judge Offline Evals:** Calibrating evaluation pipelines for advice quality, accuracy, and safety.
-- [ ] **Cloud Deployment:** Final online deployment and API integration.
+- [x] **Frontend Enhancement:** Polished intuitive client UI and interactive dashboard experience.
+
+🌐 **Live App:** [zynx-ai-cibil-coach.vercel.app](https://zynx-ai-cibil-coach.vercel.app/)
 
 🔗 Full breakdown → [AI-Cibil-Coach](https://github.com/Riishi-01/AI-Cibil-Coach)
 
