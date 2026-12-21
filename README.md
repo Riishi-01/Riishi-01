@@ -1,118 +1,36 @@
-<div align="center">
+# Rishi Reddy 👋
 
-# 👋 Hello, Rishi This Side [AI Engineer] 😊
+AI/ML Engineer working across aerospace and Earth observation — spaceborne ML, autonomous data pipelines, and agentic AI systems. Based in Hyderabad, India.
 
-**I build, evaluate, and optimize AI Agents** — with a strong focus on reliability, benchmarking, and real-world performance.
+## GeoAI
 
-*If it's an LLM system, I want to know how it fails before it ships.*
+- **[Sentinel-2 Semantic Change Detection](https://github.com/Riishi-01/semantic-change-detection)** — Two-stage U-Net for 10 m land-cover change mapping on Sentinel-2 L2A pairs.  
+  `OSCD test F1 0.594` · `314.2 ha mapped` · `11 classes`
 
-</div>
+- **[Hyperspectral Cover-Crop Nitrogen](https://github.com/Riishi-01/hyperspectral-cover-crop-nitrogen)** — XGBoost, PLSR and Ridge models on EMIT and PRISMA spectra.  
+  `New-field biomass R² 0.80` · `New-date nitrogen R² −0.01`
 
----
+- **[Sentinel-2 STAC Pipeline](https://github.com/Riishi-01/sentinel2-stac-pipeline)** · **[Live catalog](https://riishi-01.github.io/sentinel2-stac-pipeline/)** — Quality-gated, lineage-tracked L2A ingestion into COGs, STAC items, and static catalogs.  
+  `99.7% fewer bytes read` · `43.6s → 4.1s cached` · `106 tests`
 
-## 🚀 Current Stack
+- **[Cotton Pest Early Warning & UAV Planner](https://github.com/Riishi-01/crop-health-monitoring-and-pest-prediction)** · **[Live dashboard](https://riishi-01.github.io/remote-sensing-crop-health-and-pest-monitoring/)** — District advisories to 10 m field risk rankings and targeted UAV survey plans.  
+  `80,707 ha mapped` · `+0.4% vs 2024–25 official cotton area`
 
-| Category | Tools |
-|---|---|
-| 🤖 **AI Coding** | Kiro CLI · GitHub Copilot |
-| 🧠 **Primary Models** | Claude Sonnet 5 · MiniMax M3 |
-| 🛠️ **Focus** | Agentic AI · LLM Evaluation · Benchmarking · Testing Frameworks |
+## AI Agentic Systems
 
----
+- **[AI Data Scientist — Text2SQL Agent](https://github.com/Riishi-01/Text2Sql-Agent)** — LangGraph agent with a deterministic SQL validator over PostgreSQL.  
+  `32/39 queries passing (82.1%)` · `+15.4pp over baseline`
 
-## 🔬 Current Projects
+- **[Multi-Agent Email Automation](https://github.com/Riishi-01/Multi-Agent-Email-Automation-Evals)** — Retriever, Resolver, and Reflexive agents over 8 tools and clause-aware policy RAG.  
+  `29/36 outcomes matched (80.6%)` · `3 agents` · `8 tools`
 
-<div align="center">
+- **[Zynx AI CIBIL Coach](https://github.com/Riishi-01/Zynx-Ai-Cibil-Coach)** · **[Live app](https://zynx-ai-cibil-coach.vercel.app/)** — Customer-facing credit coach with masked PAN handling and streamed action plans.  
+  `Live` · `PAN masked` · `Plan in <5s`
 
-### 🧪 AI Data Scientist
+## Stack
 
-**Phase 1: Text-to-SQL** — *Evaluation in Progress*
-
-![Phase Progress](https://progress-bar.xyz/33?color=brightgreen&width=420&title=Phase%201%20of%203)
-
-</div>
-
-> Building an AI system that can transform natural language into accurate SQL — and proving it works through structured evaluation pipelines, benchmarks, and automated tests.
-
-### 📊 Evaluation Results — 33 / 39 Cases Passing (84.6%)
-
-```
-Easy   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥      15/16  (93.8%)
-Medium 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥            11/13  (84.6%)
-Hard   🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥                  7/10  (70.0%)
-─────────────────────────────────────────────────────
-All    🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥🟥🟥🟥🟥   33/39  (84.6%)
-```
-
-🔗 Full breakdown → [Text2Sql-Agent](https://github.com/Riishi-01/Text2Sql-Agent)
-
-<br/>
-
-<div align="center">
-
-### 💳 AI CIBIL Coach
-
-**Customer-Facing Credit Advisor** — *Live · Deployed* ✨
-
-</div>
-
-> An intelligent, customer-facing CIBIL coach that ingests KYC information (PAN card & income data), extracts credit profile metrics, and generates hyper-personalized score improvement plans.
-
-- [x] **KYC & Credit Profile Analysis:** Processes PAN card details and income metrics to compute credit standing.
-- [x] **Personalized Action Plan Engine:** Generates structured, actionable credit score improvement strategies.
-- [x] **Frontend Enhancement:** Polished intuitive client UI and interactive dashboard experience.
-
-🌐 **Live App:** [zynx-ai-cibil-coach.vercel.app](https://zynx-ai-cibil-coach.vercel.app/)
-
-🔗 Full breakdown → [AI-Cibil-Coach](https://github.com/Riishi-01/AI-Cibil-Coach)
+`Python` · `PyTorch` · `scikit-learn` · `XGBoost` · `LangGraph` · `RAG` · `FastAPI` · `Sentinel-2` · `STAC` · `COG` · `rasterio` · `Airflow` · `Docker` · `GitHub Actions` · `PostgreSQL` · `pytest`
 
 ---
 
-## 🎯 What I'm Interested In
-
-- 🤖 Building **production-ready** AI agents — the kind that survive real users
-- 📏 LLM evaluation & benchmarking that catches what demos don't
-- 🧪 AI testing frameworks — deterministic, measurable, repeatable
-- ✍️ Prompt engineering & agent workflows that scale
-- 📚 Retrieval-Augmented Generation (RAG) end-to-end
-- 🛠️ Developer tools for AI systems
-
----
-
-## 🛠️ Technical Skills
-
-**💻 Languages**
-Python • SQL
-
-**🤖 GenAI / LLM**
-LangChain • LangGraph • RAG • Agentic AI • Prompt Engineering • OpenAI GPT • LangSmith
-
-**🗄️ Data & Infrastructure**
-PostgreSQL • Vector Databases • FastAPI • Docker • Server-Sent Events (SSE) Streaming
-
-**📊 LLM Evaluation**
-SPIDER Benchmarking • Exact Match (EM) • Execution Accuracy (EX) • Multi-dimensional Rubrics • LLM-as-a-Judge Calibration
-
-**🌱 Currently Exploring**
-AI Agent Evaluation • Context Engineering • Text-to-SQL • Financial AI Advisory
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Riishi-01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="160" />
-&nbsp;&nbsp;
-<img src="https://github-readme-streak-stats.demolab.com/?user=Riishi-01&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160" />
-
-</div>
-
-<div align="center">
-
-<sub>☕ **Fun Fact:**
-
-- I read failure logs more carefully than success logs. (Secret: My AI summarizes them for me. 😅)
-- My toxic trait: I fire off incomplete prompts, burn tokens, and only gain perfect clarity after I press Enter. 😭
-
-</sub>
-
-</div>
+Open to AI/ML engineering roles in aerospace, space, and deep-tech automation. Reach me on [GitHub](https://github.com/Riishi-01).
