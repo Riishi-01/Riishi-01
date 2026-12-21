@@ -3,7 +3,7 @@
 AI/ML Engineer working across aerospace and Earth observation — spaceborne ML, autonomous data pipelines, and agentic AI systems. Based in Hyderabad, India.
 
 <p align="center">
-  <img src="assets/geoai-orbit.svg" width="760" alt="Morning sun rays fade toward a round Earth while a satellite orbits it — AI/ML for Earth observation: observe, infer, automate.">
+  <img src="assets/geoai-orbit.svg" width="760" alt="Animated strip: morning sun rays fade toward a round Earth while a satellite orbits closely on its sunlit side — morning pass, AI/ML for Earth observation: observe, infer, automate.">
 </p>
 
 ## GeoAI
