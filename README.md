@@ -2,6 +2,10 @@
 
 AI/ML Engineer working across aerospace and Earth observation — spaceborne ML, autonomous data pipelines, and agentic AI systems. Based in Hyderabad, India.
 
+<p align="center">
+  <img src="assets/geoai-orbit.svg" width="760" alt="Morning sun rays fade toward a round Earth while a satellite orbits it — AI/ML for Earth observation: observe, infer, automate.">
+</p>
+
 ## GeoAI
 
 - **[Sentinel-2 Semantic Change Detection](https://github.com/Riishi-01/semantic-change-detection)** — Two-stage U-Net for 10 m land-cover change mapping on Sentinel-2 L2A pairs.  
